@@ -49,7 +49,7 @@ Esto es código:
 ```
 Esto si que tiene esapcios         hola
 Instrucción 1
-        INstrucción 2
+        Instrucción 2
 ```
 
 ```python
