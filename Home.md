@@ -1,4 +1,4 @@
-![](https://github.com/Nuriadj/Mecatronica-TEST/raw/main/Logo-urjc.png)Aprendiendo markdown
+Aprendiendo markdown
 
 # Esto es un encabezado de Nivel 1
 
