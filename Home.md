@@ -41,4 +41,12 @@ Vamos a poner imágenes
 
 ![](https://github.com/Nuriadj/Mecatronica-TEST/raw/main/Logo-urjc.png)
 
-HOy vamos a usar el programa [InkScape](https://inkscape.org/es/) 
+Hoy vamos a usar el programa [InkScape](https://inkscape.org/es/) 
+
+
+Esto es código:
+```
+Esto si que tiene esapcios         hola
+Instrucción 1
+        INstrucción 2
+```
