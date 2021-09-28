@@ -32,4 +32,5 @@ Esta es una lista enumerada:
 3. ....
 
 Esta **palabra** estará en negrita porque se considera importante.
-si solo se pone un * lo resalta en *cursiva*
+
+Si solo se pone un * lo resalta en *cursiva*
