@@ -19,4 +19,4 @@ También saltas de línea si dejas dos espacios blancos al final
 Esto está en otra línea.
 
 
-                     Los espacios del principio se los come     y       entre       las        palabras        también.
+Los espacios se los come     y       entre       las        palabras        también.
