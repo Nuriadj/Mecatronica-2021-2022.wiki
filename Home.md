@@ -45,10 +45,14 @@ Hoy vamos a usar el programa [InkScape](https://inkscape.org/es/)
 
 
 Esto es código:
-´´´
+
 ```
 Esto si que tiene esapcios         hola
 Instrucción 1
         INstrucción 2
 ```
-´´´
+
+```python
+def hola(a):
+    print(hola)
+```
