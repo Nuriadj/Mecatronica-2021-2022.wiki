@@ -1,4 +1,4 @@
-Welcome to the Mecatronica-2021-2022 wiki!
+Aprendiendo markdown
 
 # Esto es un encabezado de Nivel 1
 
@@ -36,3 +36,7 @@ Esta **palabra** estará en negrita porque se considera importante.
 Si solo se pone un * lo resalta en *cursiva*
 
 Vamos a **resaltar un texto.**
+
+Vamos a poner imágenes
+
+https://github.com/Nuriadj/Mecatronica-TEST/raw/main/Logo-urjc.png
