@@ -14,3 +14,6 @@ estoy probando
 esto
 
 Esto si que es un salto de línea
+
+También saltas de línea si dejas dos espacios blancos al final  
+Esto está en otra línea.
