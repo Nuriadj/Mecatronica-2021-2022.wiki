@@ -19,4 +19,14 @@ También saltas de línea si dejas dos espacios blancos al final
 Esto está en otra línea.
 
 
-Los espacios se los come     y       entre       las        palabras        también.
+Los espacios de       entre       las        palabras        se     los        come.
+
+Lista de tareas a realizar:
+* Tarea 1
+* Tarea 2
+* Tarea X
+
+Esta es una lista enumerada:
+1. Esto es el punto 1
+2. Esto el punto 2
+3. ....
